@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>dom event</h1>
+    <!-- option 1 for event handler -->
+    <button onclick="console.log(7)">Click me</button>
+    <button onclick="console.log('i am clicked')">another button</button>
+    <input type="text" >
+
+    <br>
+    <!-- option 2 for event handler -->
+    <button onclick="document.body.style.backgroundColor = 'red'">Make Red</button>
+    <button onclick="makeYellow()">Make yellow</button>
+    <button id="bt-make-blue">Make Blue</button>
+    <script>
+        const makeBlue = document.getElementById('btn-make-blue')
+        makeBlue.onclick = function makeBlue(){
+            document.body.style.backgroundColor('blue');
+        }
+    </script>
+    
+    <script src="js/scripts.js"></script>
+</body>
+</html>

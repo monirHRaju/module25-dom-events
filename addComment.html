@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Post Comment</title>
+    <style>
+        .comment {
+            background-color: lightskyblue;
+            padding: 25px 10px;
+            border-radius: 10px;
+            border: 1px solid blue;
+            font-size: 20px;
+        }
+    </style>
+</head>
+<body>
+    <section id="comment-section">
+        <h1>Comment List</h1>
+        <p id="comment" class="comment">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Perspiciatis nemo non nesciunt at, blanditiis quo reprehenderit neque quae quod. Porro!</p>
+        <p id="comment" class="comment">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Perspiciatis nemo non nesciunt at, blanditiis quo reprehenderit neque quae quod. Porro!</p>
+        <p id="comment" class="comment">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Perspiciatis nemo non nesciunt at, blanditiis quo reprehenderit neque quae quod. Porro!</p>
+
+        
+    </section>
+        <textarea name="comment" id="comment-box" cols="50" rows="10"></textarea>
+        <br><button id="post-comment">Post Comment</button>
+    <script>
+        document.getElementById('post-comment')
+        .addEventListener('click', function(){
+            const comment = document.getElementById('comment-box')
+
+            const newPara = document.createElement('p');
+            newPara.innerText = comment.value;
+            newPara.classList.add('comment')
+            
+            
+            document.getElementById('comment-section').appendChild(newPara)
+            comment.value = ''; 
+        })
+    </script>
+</body>
+</html>

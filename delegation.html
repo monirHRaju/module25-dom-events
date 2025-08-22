@@ -1,0 +1,37 @@
+<h1>Explore the concept of Event Delegate</h1>
+
+<ol id="item-list">
+    <li class="item">My Awesome Item - 1</li>
+    <li class="item">My Awesome Item - 2</li>
+    <li class="item">My Awesome Item - 3</li>
+    <li class="item">My Awesome Item - 4</li>
+    <li class="item">My Awesome Item - 5</li>
+    <li class="item">My Awesome Item - 6</li>
+</ol>
+<button id="btn-add-item">Add new item</button>
+
+<script>
+    
+    //add a new item 
+    document.getElementById('btn-add-item')
+    .addEventListener('click', function(){
+        //parent to added to
+        const ol = document.getElementById('item-list')
+        const li = document.createElement('li')
+        li.innerText= 'New Item added'
+        li.classList.add('item')
+        ol.appendChild(li)
+    })
+
+
+    //remove list item
+    document.getElementById('item-list')
+        .addEventListener('click', function(event){
+            // console.log(event.target)
+            event.target.parentNode.removeChild(event.target)
+        })
+    
+        // explain event delegate in js for beginner with example (chat gpt)
+
+    
+</script>

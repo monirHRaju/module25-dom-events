@@ -1,0 +1,45 @@
+<input type="text" placeholder="Your name" id="user-input">
+<input type="email" placeholder="Your email" id="user-email">
+<button id="mEnter">Mouse Enter</button>
+
+
+
+
+<script>
+    // document.getElementById('mEnter')
+    // .addEventListener('mousemove', function(){
+    //     console.log('enter trigger')
+    // })
+
+    
+    // document.getElementById('mEnter')
+    // .addEventListener('mouseout', function(){
+    //     console.log('out trigger')
+    // })
+
+    // document.getElementById('user-input')
+    // .addEventListener('focus', function(){
+    //     console.log('user about to write user')
+    // })
+    
+    // document.getElementById('user-email')
+    // .addEventListener('focus', function(){
+    //     console.log('user about to write email')
+    // })
+    // // BLUR
+    // document.getElementById('user-input')
+    // .addEventListener('blur', function(){
+    //     console.log('user finised writing user')
+    // })
+    // document.getElementById('user-email')
+    // .addEventListener('blur', function(){
+    //     console.log('user FINISHED write email')
+    // })
+
+    //keyboard
+    document.getElementById('user-input')
+    .addEventListener('keyup', function(event){
+        console.log('typing',event.target.value)
+    })
+
+</script>
